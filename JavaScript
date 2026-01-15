@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chúc mừng Tết Nguyên Đán Bính Ngọ 2026 – An khang thịnh vượng">
+<title>Tết Bính Ngọ 2026</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+--red:#C81E1E;
+--gold:#FACC15;
+--bg:#FFF7ED;
+--dark:#7F1D1D;
+--text:#374151;
+}
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Inter,sans-serif;
+background:var(--bg);
+color:var(--text);
+transition:.4s;
+overflow-x:hidden;
+}
+body.dark{
+background:var(--dark);
+color:#F3F4F6;
+}
+h1,h2,h3{
+font-family:'Playfair Display',serif;
+margin-top:0;
+}
+header nav{
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(200,30,30,.95);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:1rem;
+}
+.logo{
+color:#fff;
+font-size:1.5rem;
+font-weight:700;
+}
+nav ul{
+list-style:none;
+display:flex;
+gap:1.5rem;
+margin:0;
+padding:0;
+}
+nav a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+}
+.theme-toggle{
+background:none;
+border:none;
+color:#fff;
+font-size:1.4rem;
+cursor:pointer;
+margin-left:.5rem;
+}
+
+#hero{
+padding:8rem 2rem;
+text-align:center;
+color:#fff;
+position:relative;
+background:linear-gradient(135deg,var(--red),#e65100);
+}
+#hero::before{
+content:"";
+position:absolute;
+inset:0;
+background:url('https://img.freepik.com/premium-photo/colorful-blossoms-bloom-small-village-before-tet-festival-vietnam-lunar-yearview-peach-branches-cherry-blossoms-with-vietnamese-food-tet-holiday-blurred-background_620624-6284.jpg') center/cover no-repeat;
+opacity:.25;
+}
+#hero>*{position:relative}
+
+.btn{
+display:inline-block;
+background:var(--gold);
+color:#7C2D12;
+padding:1rem 2rem;
+border-radius:50px;
+font-weight:700;
+text-decoration:none;
+margin:.5rem;
+cursor:pointer;
+}
+
+section{
+max-width:1200px;
+margin:auto;
+padding:5rem 2rem;
+}
+
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:2rem;
+}
+.card{
+background:#fff;
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+transition:.3s;
+}
+body.dark .card{background:#5c1e1e}
+.card:hover{transform:translateY(-8px)}
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+.card-content{padding:1.5rem}
+
+.divider{
+height:140px;
+background-repeat:no-repeat;
+background-position:center;
+background-size:contain;
+}
+.divider.cloud{background-image:url('https://i.imgur.com/5Z6RZxG.png')}
+.divider.peach{background-image:url('https://i.imgur.com/7R6QJkK.png')}
+.divider.lantern{background-image:url('https://i.imgur.com/kZ3L5Zj.png')}
+
+#wishOutput{
+font-size:1.6rem;
+margin:2rem 0;
+font-style:italic;
+}
+body.dark #wishOutput{color:var(--gold)}
+
+footer{
+background:var(--red);
+color:#fff;
+text-align:center;
+padding:3rem 2rem;
+}
+
+.to-top{
+position:fixed;
+right:1.5rem;
+bottom:1.5rem;
+width:50px;
+height:50px;
+border-radius:50%;
+background:var(--gold);
+color:#7C2D12;
+display:grid;
+place-items:center;
+opacity:0;
+visibility:hidden;
+transition:.3s;
+cursor:pointer;
+}
+.to-top.show{opacity:1;visibility:visible}
+
+#footer-fireworks{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:40vh;
+pointer-events:none;
+z-index:999;
+}
+.footer-firework{
+position:absolute;
+width:6px;
+height:6px;
+border-radius:50%;
+animation:explode 1.5s forwards;
+}
+@keyframes explode{
+0%{transform:scale(0);opacity:1}
+100%{transform:scale(5);opacity:0}
+}
+
+.petal{
+position:absolute;
+width:18px;
+height:28px;
+background:linear-gradient(#ff9aa2,#ff6b6b);
+border-radius:50% 0 50% 50%;
+animation:fall linear infinite;
+opacity:.8;
+}
+@keyframes fall{
+0%{transform:translateY(-100vh) rotate(0)}
+100%{transform:translateY(100vh) rotate(720deg)}
+}
+</style>
+</head>
+
+<body class="light">
+
+<header>
+<nav>
+<div class="logo">Tết Bính Ngọ 2026 🐎</div>
+<ul>
+<li><a href="#hero">Trang chủ</a></li>
+<li><a href="#gioi-thieu">Ý nghĩa</a></li>
+<li><a href="#phong-tuc">Phong tục</a></li>
+<li><a href="#loi-chuc">Lời chúc</a></li>
+</ul>
+<button class="theme-toggle" onclick="toggleTheme()"><i id="theme-icon" class="fas fa-moon"></i></button>
+<button class="theme-toggle" onclick="toggleSound()"><i id="sound-icon" class="fas fa-volume-up"></i></button>
+</nav>
+</header>
+
+<section id="hero">
+<h1>Chúc Mừng Năm Mới 2026</h1>
+<p>An khang – Thịnh vượng – Vạn sự như ý</p>
+<a class="btn" href="#phong-tuc">Khám phá Tết</a>
+</section>
+
+<div class="divider cloud"></div>
+
+<section id="gioi-thieu">
+<h2 style="text-align:center">Ý Nghĩa Tết Nguyên Đán</h2>
+<div class="card-grid">
+<div class="card"><img src="https://runawayrice.com/wp-content/uploads/2017/01/a-Square-Sticky-Rice-Cakes-Banh-Chung.jpg"><div class="card-content"><h3>Bánh chưng</h3><p>Biểu tượng đất trời, sum họp.</p></div></div>
+<div class="card"><img src="https://media-en.thaythichtructhaiminh.com/files/huyen_anh/2024/02/01/peach-blossom-in-spring-2149.jpg"><div class="card-content"><h3>Hoa đào</h3><p>May mắn – bình an – khởi đầu mới.</p></div></div>
+</div>
+</section>
+
+<div class="divider peach"></div>
+
+<section id="phong-tuc">
+<h2 style="text-align:center">Phong Tục Ngày Tết</h2>
+<p style="text-align:center">Lì xì – chúc Tết – đoàn viên gia đình.</p>
+</section>
+
+<div class="divider lantern"></div>
+
+<section id="loi-chuc" style="text-align:center">
+<h2>Lời Chúc Tết</h2>
+<button class="btn" onclick="generateWish()">Nhận lời chúc 🎉</button>
+<p id="wishOutput">Nhấn nút để nhận lời chúc may mắn!</p>
+</section>
+
+<footer>
+<p>🌸 Chúc mừng năm mới 2026 – An khang thịnh vượng 🌸</p>
+</footer>
+
+<div id="footer-fireworks"></div>
+<div class="to-top" onclick="scrollToTop()">↑</div>
+
+<audio id="firework-sound" preload="auto">
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9e9c6b7a3d.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let soundEnabled=true;
+const fireworkSound=document.getElementById('firework-sound');
+
+function toggleTheme(){
+document.body.classList.toggle('dark');
+document.getElementById('theme-icon').className=
+document.body.classList.contains('dark')?'fas fa-sun':'fas fa-moon';
+}
+function toggleSound(){
+soundEnabled=!soundEnabled;
+document.getElementById('sound-icon').className=
+soundEnabled?'fas fa-volume-up':'fas fa-volume-mute';
+}
+function generateWish(){
+const w=[
+"An khang thịnh vượng!",
+"Tiền vô như nước!",
+"Sức khỏe dồi dào!",
+"Gia đình hạnh phúc!",
+"Vạn sự như ý!"
+];
+document.getElementById('wishOutput').innerText=w[Math.floor(Math.random()*w.length)];
+}
+
+let petalCount=0;
+setInterval(()=>{
+if(petalCount>25)return;
+petalCount++;
+const p=document.createElement('div');
+p.className='petal';
+p.style.left=Math.random()*100+'vw';
+p.style.animationDuration=(8+Math.random()*8)+'s';
+document.body.appendChild(p);
+setTimeout(()=>{p.remove();petalCount--},15000);
+},700);
+
+let fwInterval=null;
+window.addEventListener('scroll',()=>{
+const nearBottom=window.innerHeight+window.scrollY>=document.body.offsetHeight-200;
+if(nearBottom && !fwInterval){
+fwInterval=setInterval(()=>{
+const fw=document.createElement('div');
+fw.className='footer-firework';
+fw.style.left=Math.random()*100+'%';
+fw.style.bottom=Math.random()*30+'px';
+fw.style.background=['#FACC15','#EF4444','#22C55E'][Math.floor(Math.random()*3)];
+document.getElementById('footer-fireworks').appendChild(fw);
+if(soundEnabled){
+fireworkSound.currentTime=0;
+fireworkSound.volume=0.2;
+fireworkSound.play();
+}
+setTimeout(()=>fw.remove(),1500);
+},500);
+}
+if(!nearBottom && fwInterval){
+clearInterval(fwInterval);
+fwInterval=null;
+}
+});
+
+const toTop=document.querySelector('.to-top');
+window.addEventListener('scroll',()=>{
+window.scrollY>400?toTop.classList.add('show'):toTop.classList.remove('show');
+});
+function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}
+</script>
+
+</body>
+</html>
